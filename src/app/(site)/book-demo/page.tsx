@@ -7,7 +7,7 @@ import { ICONS, Icon, Kicker, WRAP } from '@/components/site/ui';
 export const metadata: Metadata = pageMetadata({
   path: '/book-demo',
   title: 'Book a Free Gyanama Demo',
-  description: 'Book a 20-minute Gyanama demo. See the school app, the AI attendance calls and the fee follow-up on real screens, and get plans and pricing.',
+  description: 'Book a 15-minute Gyanama demo. See the school app, the AI attendance calls and the fee follow-up on real screens, and get plans and pricing.',
 });
 
 const POINTS = [
@@ -27,7 +27,7 @@ export default function BookDemoPage() {
           <div>
             <Kicker>Book a demo</Kicker>
             <h1 className="mt-4 font-fraunces text-[2.1rem] font-medium leading-[1.08] tracking-[-0.02em] text-ink md:text-[3.2rem]">See Gyanama run on a school like yours.</h1>
-            <p className="mt-4 font-inter text-[15px] leading-relaxed text-ink/65 md:text-lg">A 20-minute call with the founders, on real screens. Pick a time in the calendar that suits you.</p>
+            <p className="mt-4 font-inter text-[15px] leading-relaxed text-ink/65 md:text-lg">A 15-minute call with the founders, on real screens. Pick a time in the calendar that suits you.</p>
             <ul className="mt-7 space-y-3">
               {POINTS.map((p) => (
                 <li key={p} className="flex items-start gap-3 font-inter text-[15px] text-ink/75">

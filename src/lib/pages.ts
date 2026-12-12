@@ -24,5 +24,5 @@ export const PAGE_INDEX: Record<string, { label: string; line: string }> = {
   '/vs-school-management-software': { label: 'Gyanama vs school software', line: 'Records versus follow-up, side by side.' },
   '/use-cases': { label: 'Use cases', line: 'A normal week at a school that uses Gyanama.' },
   '/about': { label: 'About Gyanama', line: 'Who built it and why.' },
-  '/book-demo': { label: 'Book a demo', line: 'A 20-minute call on real screens.' },
+  '/book-demo': { label: 'Book a demo', line: 'A 15-minute call on real screens.' },
 };

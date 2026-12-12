@@ -2,7 +2,7 @@ export const hero = {
   eyebrow: 'For CBSE, ICSE and State Board schools',
   headline: 'When a child keeps missing school, Gyanama calls the parent.',
   sub: 'Gyanama checks attendance, fees and marks every day. When attendance slips, it messages the family and then calls. When fees are overdue, it calls. When a student starts slipping, it tells the teacher. Every outcome is logged.',
-  primary: 'Book a 20-minute demo',
+  primary: 'Book a 15-minute demo',
   secondary: 'See how a call goes',
   proof: ['Calls families about absences', 'Follows up on overdue fees', 'Flags students who are slipping'],
 };

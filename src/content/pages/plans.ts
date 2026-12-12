@@ -33,7 +33,7 @@ export const plans: LandingContent = {
     { q: 'Who moves our data in?', a: 'Our team. Send us your students, staff, classes and timetable in Excel and we import them.' },
   ],
   related: ['/features', '/voice-agent-for-schools', '/ai-timetable-generator', '/book-demo'],
-  cta: { title: 'Talk to us for pricing.', body: 'A 20-minute call with real screens. We share pricing for your school on the call.' },
+  cta: { title: 'Talk to us for pricing.', body: 'A 15-minute call with real screens. We share pricing for your school on the call.' },
   updated: '2026-10-31',
 };
 

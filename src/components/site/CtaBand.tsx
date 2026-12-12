@@ -1,7 +1,7 @@
 import { Button, GRAIN, ICONS, Icon, WRAP } from '@/components/site/ui';
 import { SITE } from '@/lib/site';
 
-export function CtaBand({ title = 'See how Gyanama would follow up in your school.', body = 'A 20-minute call with real screens. We share plans and pricing on the call.' }: { title?: string; body?: string }) {
+export function CtaBand({ title = 'See how Gyanama would follow up in your school.', body = 'A 15-minute call with real screens. We share plans and pricing on the call.' }: { title?: string; body?: string }) {
   return (
     <section id="demo" className="bg-white pb-16 md:pb-24">
       <div className={WRAP}>

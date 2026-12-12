@@ -8,7 +8,7 @@ import { ICONS, Icon, Kicker, WRAP } from '@/components/site/ui';
 export const metadata: Metadata = pageMetadata({
   path: '/contact-us',
   title: 'Contact Gyanama: Talk to the Team',
-  description: 'Call, email or WhatsApp the Gyanama team, or book a 20-minute demo of the school app. Our registered office is in Sector 63, Noida.',
+  description: 'Call, email or WhatsApp the Gyanama team, or book a 15-minute demo of the school app. Our registered office is in Sector 63, Noida.',
 });
 
 const CHANNELS = [
@@ -49,7 +49,7 @@ export default function ContactPage() {
             </div>
             <div className="flex flex-col justify-between rounded-[1.75rem] p-7 text-white md:p-9" style={{ backgroundImage: 'linear-gradient(160deg, #27187E 0%, #1B1059 100%)' }}>
               <div>
-                <h2 className="font-fraunces text-[1.6rem] font-medium leading-tight md:text-[2rem]">Book a 20-minute demo</h2>
+                <h2 className="font-fraunces text-[1.6rem] font-medium leading-tight md:text-[2rem]">Book a 15-minute demo</h2>
                 <p className="mt-3 font-inter text-[15px] leading-relaxed text-white/75">See attendance, fees, homework and the AI calls on real screens. We share plans and pricing on the call.</p>
               </div>
               <CalPopupButton className="mt-8 inline-flex w-full items-center justify-center gap-2 rounded-full bg-white px-6 py-3.5 font-inter text-[15px] font-semibold text-indigo transition hover:bg-peri-wash">
