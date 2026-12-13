@@ -33,7 +33,7 @@ export function OrganizationSchema() {
           email: SITE.email,
           availableLanguage: ['English', 'Hindi'],
         },
-        sameAs: [SITE.linkedIn, SITE.instagram, SITE.twitter, SITE.facebook],
+        sameAs: [SITE.linkedIn, SITE.instagram, SITE.twitter, SITE.facebook, SITE.youtube],
       }}
     />
   );

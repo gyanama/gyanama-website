@@ -23,6 +23,7 @@ export const SITE = {
   facebook: 'https://www.facebook.com/profile.php?id=61590886200138',
   twitter: 'https://x.com/Gyanama_in',
   twitterHandle: '@Gyanama_in',
+  youtube: 'https://www.youtube.com/@gyanama',
   founders: [
     { name: 'Yash Bhardwaj', jobTitle: 'Co-founder, Director & CEO' },
     { name: 'Rachit Mittal', jobTitle: 'Co-founder, Director & CTO' },
